@@ -1,0 +1,16 @@
+# Build artifacts
+dist/
+build/
+*.spec
+*.exe
+
+# Python junk
+__pycache__/
+*.pyc
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Runtime user data
+AliceHalcyonAI/
